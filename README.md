@@ -12,7 +12,7 @@ Linux · Active Directory · SIEM (Wazuh) · Nmap · Serveur Windows · Metasplo
 
 | Projet | Technologies et thèmes |
 |---|---|
-| Sécurisation d'un environnement Active Directory | Active Directory, Serveur Windows |
+| [Sécurisation d'un environnement Active Directory](https://github.com/urielmadeit/securisation-active-directory) | Active Directory, Serveur Windows |
 | Réponse à incident avec le SIEM Wazuh | Wazuh |
 | Test d'intrusion | Cyber Kill Chain |
 | Reconnaissance réseau | Kali Linux, Nmap |
